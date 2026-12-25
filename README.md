@@ -1,5 +1,7 @@
 # repo2mmd
 
+> **No longer maintained.** This repository was archived in December 2026. The code stays here to read and to fork.
+
 repo2mmd scans a repository and writes its dependency graph as a Mermaid
 diagram and as JSON. The output is deterministic: the same input gives the
 same Mermaid bytes, and the same JSON bytes when `SOURCE_DATE_EPOCH` is set. Every import edge in the JSON names the file and line that
